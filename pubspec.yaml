@@ -1,0 +1,36 @@
+name: bayeniass
+description: Application BAYE NIASS REK
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  audioplayers: ^6.5.1
+  provider: ^6.1.5+1
+  shared_preferences: ^2.0.15
+  google_fonts: ^6.3.2
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Images
+    - assets/images/
+    # Audio
+    - assets/audio/
+    # JSON data
+    - assets/data/
